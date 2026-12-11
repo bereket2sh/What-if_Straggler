@@ -22,4 +22,12 @@ This notebook reproduces the original authors' experiments and evaluates our pro
 - [Project Repository](https://github.com/bereket2sh/Stragler_project)
 - [Original Authors' Repository](https://github.com/bytedance-seed/straggleranalysis)
 
+## Run on Kaggle
+
+[**Open the Interactive Notebook on Kaggle**](https://www.kaggle.com/code/bereketshimelsayele/notebook98fa11117c)
+
+Enable Internet access and select **Run All** to reproduce the experiments. No dataset uploads or manual setup are required.
+
+**Estimated runtime:** 10–12 minutes (CPU only).
+
 All generated results and figures are packaged into `kaggle_results.zip`, available under the **Output** tab.
