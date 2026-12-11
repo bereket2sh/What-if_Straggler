@@ -1,9 +1,25 @@
-# What-if Straggler Analysis
+# Reproducing and Evaluating What-if Straggler Analysis for LLM Training
 
-CSCE 555 final project by Bereket Ayele and Akriti Sharma.
+**CSCE 555 – Operating Systems | Fall 2026**  
+**Authors:** Bereket Ayele and Akriti Sharma
 
-This notebook reproduces the example traces and synthetic experiments from *What-if Straggler Analysis for LLM Training*. It also generates the figures used in the project report.
+## Overview
 
-## Running the notebook
+This notebook reproduces the original authors' experiments and evaluates our proposed median-based approach through synthetic straggler scenarios. It automatically downloads the required source code, runs the experiments, generates figures, and compares the results against those reported in our project.
 
-Open the notebook in Kaggle or Jupyter. In Kaggle, turn on internet access, add the repository URL in the first cell, then run all cells. A GPU is not needed; the experiments take about 10 minutes on Kaggle.
+## How to Run
+
+1. Open the notebook on Kaggle and click **Copy & Edit**.
+2. Enable **Internet** under Session options.
+3. Select **Run All**.
+
+**Runtime:** Approximately 10–12 minutes.  
+**Hardware:** CPU only; no GPU required.  
+**Setup:** No manual downloads or dataset uploads required.
+
+## Source Code
+
+- [Project Repository](https://github.com/bereket2sh/Stragler_project)
+- [Original Authors' Repository](https://github.com/bytedance-seed/straggleranalysis)
+
+All generated results and figures are packaged into `kaggle_results.zip`, available under the **Output** tab.
